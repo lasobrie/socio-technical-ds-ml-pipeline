@@ -65,18 +65,6 @@ Below is an outline of headings detected in the notebook to help you navigate:
 - Classification (surge): Logistic/Calibrated models → Tree ensembles.
 - **Time‑aware validation** (rolling/blocked CV), **error calibration**, and **period‑specific accuracy** (e.g., weekday/seasonal windows).
 
-## Reproducibility & Project Structure
-```
-.
-├─ DS_ML_Pipeline_for_Socio_Technical_Systems_SPO.ipynb
-├─ data/                  # put raw or processed inputs here (e.g., 911.csv)
-├─ models/                # saved models, metrics, artifacts
-├─ reports/               # figures, tables, exportable summaries
-├─ requirements.txt
-└─ README.md
-```
-- Set a **random seed** in model cells where supported.
-- Save intermediate artifacts in `models/` and plots in `reports/` to organize outputs.
 
 ## Tips for adaptation
 - Replace the example dataset with your domain data (e.g., control rooms, healthcare operations).
